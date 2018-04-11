@@ -18,4 +18,4 @@ Consider Mattias Westlund for composition.
   * Agrarian: guitar and penny whistle
   * Industrial: ? and organ
   * Aesthete: harp and flute
-  * Wastelands: ? and ?
+  * Wastelands: ? and trumpet
