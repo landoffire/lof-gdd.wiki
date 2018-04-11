@@ -7,3 +7,4 @@ In a world with intense volcanic activity, eruptions are just a part of life —
 ## Links
 
 [Story (Contains Spoilers)](https://github.com/landoffire/lof-gdd/wiki/Story)
+[World](https://github.com/landoffire/lof-gdd/wiki/World)
