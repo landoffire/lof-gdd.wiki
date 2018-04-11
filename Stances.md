@@ -1,0 +1,2 @@
+Stances are a way to shape a character to the moment’s need without refitting. Need to sneak past enemies? Enter the Lurk stance. Need to rescue an ally about to be overwhelmed? Enter your Berserk stance and dish out that bit of extra damage.
+(Each stance should have pros and cons in combat as well as sneaking etc, such as Berserk drops def super low, and lurk raises the ability to dodge attacks etc, but drops something like attack power)
