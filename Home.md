@@ -32,9 +32,9 @@ In a world with intense volcanic activity, eruptions are just a part of life —
 
 ## Assets
 
-[Art]
+[Art](https://github.com/landoffire/lof-gdd/wiki/Art)
 
-[Music]
+[Music](https://github.com/landoffire/lof-gdd/wiki/Music)
 
 ## Other
 
