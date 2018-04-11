@@ -15,7 +15,7 @@ Consider Mattias Westlund for composition.
 * Percussion
 * Choir
 * Regional cues
-  * Agrarian: guitar and penny whistle
-  * Industrial: ? and organ
-  * Aesthete: harp and flute
-  * Wastelands: ? and trumpet
+  * Agrarian: guitar, penny whistle, marimba
+  * Industrial: ?, organ, vibraphone
+  * Aesthete: harp, flute, xylophone
+  * Wastelands: ?, trumpet, orchestral hit
