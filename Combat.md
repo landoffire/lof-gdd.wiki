@@ -12,4 +12,4 @@ Damage types:
   * Freezing
   * Corroding
 
-Weapons will come in approximately 10 classes with ~5 generic and ~5 named weapons each for ~100 distinct items. Probably include some ranks in the generic weapons (longsword, fine longsword).
+[Weapons](https://github.com/landoffire/lof-gdd/wiki/Weapons)
