@@ -8,8 +8,6 @@ Sharding support could help quite a bit with the resource consumption issue. Sha
 
 ## Hosting
 
-~~To start with, a solution like tmwA-LoF’s SpeedyKVM should suffice. However, if the game grows enough to require sharding and more server space, we should consider moving to a solution like AWS; SpeedyKVM VPSes cannot be resized. But remember that AWS is expensive! Digital Ocean might be a better option for going big, and still offers the ability to get sub-millisecond communication between the servers.~~
-
 Digital Ocean is currently (April 2018) the most competitively priced option with the features we need.
 
 ## Architecture
