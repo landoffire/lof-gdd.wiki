@@ -1,3 +1,5 @@
+# Server Architecture
+
 ## Basic Concerns
 
 ### Resource Consumption
