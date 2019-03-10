@@ -14,7 +14,7 @@ In a world with intense volcanic activity, eruptions are just a part of life —
 
 [Stats, Classes, and Attributes](https://github.com/landoffire/lof-gdd/wiki/Stats-and-Classes)
 
-[Skills](https://github.com/landoffire/lof-gdd/wiki/Skills)
+[Skills and Experience](https://github.com/landoffire/lof-gdd/wiki/Skills-and-Experience)
 
 [Stances](https://github.com/landoffire/lof-gdd/wiki/Stances)
 
