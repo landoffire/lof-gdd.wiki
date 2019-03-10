@@ -21,5 +21,4 @@ Three matched pairs of classes/attributes:
   * Alchemist — Wisdom
     Multipurpose support, can create concoctions on the fly to heal and damage
 
-Attributes don’t increase greatly through character progression; increases are more comparable to D&D than to tmwA. Supposing 100 levels, you might start with 40 base points dispersed at the start and 50 base points at the end _**(NOTE: we should probably increase both of these)**_.
-But, attributes can be improved through class progression. So basically, there isn’t the sort of thing where you grind a character up to the high levels and then reset stats in order to jump into a new role. Instead, while you can use your attribute dispersal to support your focus[es], time will be required for mastery.
+A new character will have 10 points in each attribute. As that character progresses in a class, the associated attribute will increase, reaching a cap of 20 at level 100. So basically, there isn’t the sort of thing where you grind a character up to the high levels and then reset stats in order to jump into a new role.
