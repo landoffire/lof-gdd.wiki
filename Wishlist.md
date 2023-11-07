@@ -3,7 +3,7 @@
 
 ## Conlang
 
-### Inflection
+### Declension
 
 * Nouns: form (concrete/abstract), case (nominative/possessive/objective/?), gender (male/female/neuter), number (singular/plural)
 * Articles: deference (honorific, neutral, derogatory), case (nominative/possessive/objective/?), gender (male/female/neuter), number (singular/plural)
