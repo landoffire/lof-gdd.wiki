@@ -1,16 +1,10 @@
 # Server Architecture
 
-## Basic Concerns
+## Short-Term Approach: Monolith
 
-### Resource Consumption
+One server process will be used for everything. This simplifies architecture to start with.
 
-Probably more resource hungry than tmwA — this isn’t for certain, but generally C++ can be quite a bit faster and lighter than Python. Beyond the language difference, the game server is going to be doing more complex stuff.
-
-### Hosting
-
-Digital Ocean is currently (April 2018) the most competitively priced option with the features we need.
-
-## Approach 1: Sharding
+## Rejected Approach: Sharding
 
 ### Overview
 
@@ -22,11 +16,11 @@ AuthServer — The gateway to the system; probably there’d only be one.
 ChatServer — Handles long-distance player communication.
 GameServer — The sharded portion; handles all local events.
 
-## Approach 2: Dynamic Instancing
+## Long-Term Approach: Dynamic Instancing
 
 ### Reasoning
 
-The sharding strategy described in the first approach has a number of merits, but it also has shortcomings. It's non-transparent, doesn't handle hotspots well, and doesn't provide for simultaneous questing, a concern if we want to do things with a complexity like tmwA's Illia— that party quest could only be run by one group at a time, an approach unacceptable in a PPORPG. 
+The sharding strategy described in the first approach has a number of merits, but it also has shortcomings. It's non-transparent, doesn't handle hotspots well, and doesn't provide for simultaneous questing, a concern if we want to do things with a complexity like tmwA's Illia— that party quest could only be run by one group at a time, an approach unacceptable in a PPORPG.
 
 Dynamic Instancing solves both problems together. By allowing maps to be handled by multiple instances, it is possible both to divide the population of a hub map according to traffic and to hide quest-takers and their foes from one another.
 
