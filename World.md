@@ -2,7 +2,7 @@
 
 ## Agrarian
 
-The breadbasket of <the region>.
+The breadbasket of Fēridūn.
 Associated with the Breaker and Ranger classes.
 
 ## Industrial
@@ -14,6 +14,3 @@ Associated with the Warrior and Tech classes.
 
 A soaring city of high commerce, learning, and glass-smithing.
 Associated with Rogue and Alchemist classes.
-
-
-
