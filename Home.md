@@ -10,6 +10,8 @@ In a world with intense volcanic activity, eruptions are just a part of life —
 
 [World](https://github.com/landoffire/lof-gdd/wiki/World)
 
+[Language](https://github.com/landoffire/lof-gdd/wiki/Language)
+
 ## Mechanics
 
 [Stats, Classes, and Attributes](https://github.com/landoffire/lof-gdd/wiki/Stats-and-Classes)
